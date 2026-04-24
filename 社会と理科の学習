@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>学校ハック：GitHub Pages 起動完了！</h1>
+  <script>
+    alert("これが動けば、学校の制限を突破した証拠です。");
+    console.log("お文具さんもびっくり。");
+  </script>
+</body>
+</html>
